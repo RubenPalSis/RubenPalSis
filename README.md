@@ -30,7 +30,7 @@ Soy técnico superior en Desarrollo de Aplicaciones Multiplataforma (DAM) y desa
 | Proyecto | Qué hace y cómo está construido |
 | :-- | :-- |
 | **GestionaTeam** · [Aplicación web](https://gestionateam.web.app/) | Gestión deportiva para entrenadores y jugadores: calendario, asistencia, estadísticas y notas. **Flutter, Dart, Firebase y Firestore.** |
-| **BasketStats** · [Google Play](https://play.google.com/store/apps/details?id=com.appStatsBaloncestoRuben.basketapp) | Estadísticas de baloncesto en directo y exportación de partidos a PDF. **Java, Android Studio, Firebase e iTextPDF.** |
+| **BasketStats** · [Detalles del proyecto](https://rubenpalsis.github.io/portfolio/#proyectos) | Estadísticas de baloncesto en directo y exportación de partidos a PDF. **Java, Android Studio, Firebase e iTextPDF.** |
 | **Playbook Baloncesto** · [App](https://rubenpalsis.github.io/playbookbaloncesto/) · [Código](https://github.com/RubenPalSis/playbookbaloncesto) | Biblioteca de ejercicios, sesiones y pizarra táctica animada; funciona sin conexión. **React, TypeScript, Vite e IndexedDB.** |
 | **MiVoTunning** · [Web](https://mivotunning.com/) · [Código](https://github.com/RubenPalSis/tiendaCoches) | Tienda online con catálogo, pedidos, descuentos y pago integrado. **JavaScript, Cloudflare Workers, Firebase y Stripe.** |
 | **Fotos Transfer** · [App](https://rubenpalsis.github.io/fotos/) · [Código](https://github.com/RubenPalSis/fotos) | Transferencia cifrada de fotos y vídeos entre dispositivos, con compresión y recuperación de subidas. **JavaScript, Web Crypto y Cloudflare R2.** |
